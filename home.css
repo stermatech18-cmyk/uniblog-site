@@ -1,0 +1,104 @@
+body {
+    background-size: cover;
+}
+ul {
+    display: flex;
+    gap: 40px;
+}
+li{
+    text-align: center;
+    list-style: none;
+    text-decoration: none;
+    color: #fff;
+}
+.beast-page {
+    height: 200px;
+    width: 200px;
+    border: solid black 3px;
+    background-image: url(pics/beast1.png);
+    border-radius: 10px;
+    background-size: cover;
+    box-shadow: 0 5px 10px;
+}
+.elon-musk {
+    height: 200px;
+    width: 200px;
+    border: solid black 3px;
+    background-image: url(pics/elon1.png);
+    border-radius: 10px;
+    background-size: cover;
+    box-shadow: 0 5px 10px;
+}
+.story-page {
+    display: flex;
+    gap: 20px;
+    cursor: pointer;
+}
+a {
+    text-decoration: none;
+}
+.mark-zuck {
+    height: 200px;
+    width: 200px;
+    border: solid black 3px;
+    background-image: url(pics/zuck1.png);
+    border-radius: 10px;
+    background-size: cover;
+    box-shadow: 0 5px 10px;
+}
+.future {
+    height: 200px;
+    width: 200px;
+    border: solid black 3px;
+    background-image: url(pics/future.jpg);
+    border-radius: 10px;
+    background-size: cover;
+    box-shadow: 0 5px 10px;
+}
+h4 {
+    color: #fff;
+    text-shadow: 1px 2px 2px;
+    font-size: 24px;
+    font-weight: bold;
+}
+#page-text {
+    color: #fff;
+    text-align: center;
+
+}
+a {
+    text-align: center;
+}
+h3 {
+    text-align: center;
+}
+#h {
+    color: black;
+    justify-content: center;
+    align-items: center;
+}
+#h:hover {
+    text-decoration: underline;
+    border-bottom: 2px solid;
+    transition: border-bottom 0.3s ease-in-out;
+}
+h1 {
+    cursor: pointer;
+}
+.profile-card {
+    height: 200px;
+    width: 200px;
+    border: 3px solid black;
+    border-radius: 100px;
+    box-shadow: 0 5px 10px;
+    background-image: url(pics/sterma.jpg);
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+}
+.video {
+    cursor: pointer;
+}
+#page-text:focus {
+    cursor: progress;
+}
